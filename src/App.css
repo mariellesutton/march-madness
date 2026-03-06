@@ -1,0 +1,99 @@
+/* ── Global Reset ─────────────────────────────────────── */
+* {
+  box-sizing: border-box;
+  margin: 0;
+  padding: 0;
+}
+
+body {
+  font-family: "Segoe UI", Arial, sans-serif;
+  background-color: #f0f4f8;
+  color: #333;
+}
+
+/* ── App Wrapper ──────────────────────────────────────── */
+.app {
+  max-width: 1200px;
+  margin: 0 auto;
+  padding: 0 16px 48px;
+}
+
+/* ── Header ───────────────────────────────────────────── */
+.site-header {
+  background: linear-gradient(135deg, #c8102e, #002868);
+  color: white;
+  padding: 40px 24px;
+  text-align: center;
+  border-radius: 0 0 16px 16px;
+  margin-bottom: 32px;
+}
+
+.basketball-icon {
+  font-size: 3rem;
+  display: block;
+  margin-bottom: 8px;
+}
+
+.site-header h1 {
+  font-size: 2.2rem;
+  font-weight: 800;
+  letter-spacing: 1px;
+  margin-bottom: 10px;
+}
+
+.site-header p {
+  font-size: 1rem;
+  opacity: 0.9;
+  max-width: 540px;
+  margin: 0 auto;
+}
+
+/* ── Team Count ───────────────────────────────────────── */
+.team-count {
+  text-align: center;
+  font-size: 0.95rem;
+  color: #666;
+  margin-bottom: 20px;
+  font-style: italic;
+}
+
+/* ── Team List Grid ───────────────────────────────────── */
+.team-list {
+  display: grid;
+  grid-template-columns: repeat(auto-fill, minmax(220px, 1fr));
+  gap: 20px;
+}
+
+/* ── Team Card ────────────────────────────────────────── */
+.team-card {
+  background: white;
+  border-radius: 12px;
+  padding: 20px;
+  box-shadow: 0 2px 8px rgba(0, 0, 0, 0.08);
+  border-top: 4px solid #c8102e;
+  transition: transform 0.15s ease, box-shadow 0.15s ease;
+}
+
+.team-card:hover {
+  transform: translateY(-4px);
+  box-shadow: 0 6px 16px rgba(0, 0, 0, 0.14);
+}
+
+.team-school {
+  font-size: 1.05rem;
+  font-weight: 700;
+  color: #002868;
+  margin-bottom: 8px;
+}
+
+.team-mascot,
+.team-location {
+  font-size: 0.9rem;
+  color: #555;
+  margin-top: 4px;
+}
+
+.label {
+  font-weight: 600;
+  color: #333;
+}
